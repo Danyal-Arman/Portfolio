@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html class="scroll-smooth scroll-p-20" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- <link rel="stylesheet" href="/portfolio/css/style.css"> -->
+  </head>
+  <body class="bg-gradient-to-r from-gray-950 to-black text-gray-100 ">
+    <header
+      class="w-full flex justify-between items-center px-10 py-4 bg-transparent backdrop-blur-md border-b border-gray-500 fixed top-0 z-10"
+    >
+      <h1
+        class="text-2xl font-bold bg-gradient-to-r from-purple-500 via-blue-400 to-blue-300 bg-clip-text text-transparent"
+      >
+        Danyal Arman
+      </h1>
+      <nav>
+        <ul class="flex gap-5">
+          <li><a href="#about" class="hover:text-teal-400">About</a></li>
+          <li><a href="#skills" class="hover:text-teal-400">Skills</a></li>
+          <li><a href="#projects" class="hover:text-teal-400">Projects</a></li>
+          <li><a href="#contact" class="hover:text-teal-400">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Hero -->
+    <section class="h-screen w-full flex items-center justify-center">
+      <div class="flex flex-col items-center justify-center gap-4 ">
+        <p class=" text-white text-center font-bold p-2 bg-violet-700/10 border border-violet-700/20 w-fit rounded-xl">Web Developer</span>
+
+        <h1 class="text-5xl md:text-7xl font-bold">
+          Hi, I'm
+          <span
+            class="bg-gradient-to-r from-purple-500 via-blue-400 to-blue-300 bg-clip-text text-transparent"
+            >Danyal Arman</span
+          >
+        </h1>
+        <p class="text-xl md:text-2xl font-medium text-gray-400">
+          Crafting Innovative Web Experiences with the
+          <span class="text-purple-300">MERN Stack</span>
+        </p>
+        <div class="space-x-5">
+          <button 
+            class="bg-purple-600 py-2 px-4 rounded-md text-black font-semibold text-sm"
+          >
+           <a href="#projects">View My Work</a> 
+          </button>
+          <button
+          
+            class="relative inline-block p-[2px] bg-gradient-to-r from-purple-500 via-blue-400 to-blue-300 p-2 rounded-md"
+          >
+            <span
+              class="block px-6 py-2 bg-gray-950 rounded-lg text-sm font-semibold"
+            >
+             <a href="#contact">Contact Me</a> 
+            </span>
+          </button>
+        </div>
+    
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="min-h-[80vh] w-full space-y-20 px-5">
+      <h2 class="text-5xl font-bold w-full text-center">
+        About
+        <span
+          class="bg-gradient-to-r from-purple-400 via-blue-400 to-blue-400 bg-clip-text text-transparent"
+          >Me</span
+        >
+      </h2>
+      <div class="max-w-7xl flex flex-col mx-auto gap-16">
+        <p class="text-xl text-gray-300">
+          I'm a passionate Full Stack Developer who loves bringing ideas to life
+          through code. Specializing in the MERN stack (MongoDB, Express.js,
+          React, and Node.js), I build web applications that are not just
+          functional but also intuitive and user-friendly.
+        </p>
+        <p class="text-xl text-gray-300">
+          Over the years, I’ve worked on projects ranging from Learning
+          Management Systems to real-time collaborative platforms, and every
+          challenge has fueled my curiosity to learn and create more. For me,
+          development isn’t just about writing code — it’s about solving
+          problems and building products that truly make a difference.
+        </p>
+        <p class="text-xl text-gray-300">
+          I’m always eager to explore new technologies and push my skills
+          further, whether it’s optimizing performance, improving user
+          experiences, or experimenting with innovative ideas. For me, every
+          project is an opportunity to grow and deliver something meaningful.
+        </p>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section  id="skills" class="space-y-10 my-24">
+      <h2 class="text-5xl font-bold w-full text-center">
+        Technical
+        <span
+          class="bg-gradient-to-r from-purple-400 via-blue-400 to-blue-400 bg-clip-text text-transparent"
+          >Skills</span
+        >
+      </h2>
+      <div
+        id="skills-container"
+        class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto px-10"
+      ></div>
+
+      <p class="text-gray-400 text-center text-xl mb-10">
+        ...and still learning new technologies to grow more and more
+      </p>
+    </section>
+
+    <!-- Project -->
+    <section id="projects">
+      <h2 class="text-5xl font-bold w-full text-center">
+        Featured
+        <span
+          class="bg-gradient-to-r from-purple-400 via-blue-400 to-blue-400 bg-clip-text text-transparent"
+          >Project</span
+        >
+      </h2>
+      <!-- LMS -->
+      <div class="my-10 grid grid-cols-1 md:grid-cols-2 gap-5 ">
+        <div class="mx-5">
+
+        <div class="bg-gray-600/10   rounded-md w-full">
+          <div class="w-full">
+            <img
+              class="rounded-t-lg w-full object-cover"
+              src="/portfolio/assets/images/lms_courses.png"
+              alt="LMS Image"
+            />
+          </div>
+          <div class="flex flex-col gap-5 p-10">
+            <h2 class="text-2xl font-bold">
+              Learning Managemet System (EduGlide)
+            </h2>
+            <p class="text-gray-400 font-medium">
+              A comprehensive LMS platform built with MERN stack featuring
+              course creation, student 
+              enrollment, progress tracking, and interactive assessments.
+            </p>
+
+            <div>
+              <li class="text-gray-400">User authentication & authorization</li>
+              <li class="text-gray-400">Course creation and management</li>
+              <li class="text-gray-400">Video streaming integration</li>
+              <li class="text-gray-400">Progress tracking dashboard</li>
+              <li class="text-gray-400">Payment gateway integration</li>
+            </div>
+            <div class="flex flex-wrap gap-5">
+              <span
+                class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+                >React</span
+              >
+              <span
+                class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+                >Node.js</span
+              >
+              <span
+                class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+                >MongoDB</span
+              >
+              <span
+                class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+                >Express</span
+              >
+              <span
+                class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+                >JWT Auth</span
+              >
+              <span
+                class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+                >Razorpay</span
+              >
+            </div>
+            <div>
+                <button class="p-2 bg-violet-700 rounded-md "><a href="https://eduglide-client.onrender.com/">Watch Live</a></button>
+            </div>
+          </div>
+        </div>
+        </div>
+
+        <!-- collaborative code -->
+         <div class="mx-5">
+<div class="bg-gray-600/10  rounded-md w-full mb-10">
+
+  <div class="w-full">
+    <img
+      class="rounded-t-lg w-full h-[340px] object-cover"
+      src="https://codefile.io/_next/image?url=%2Fdemo.png&w=3840&q=75"
+      alt="Code Editor Image"
+    />
+  </div>
+  <div class="flex flex-col p-10 gap-5">
+    <h2 class="text-2xl font-bold">
+      Collaborative Code Editor (CodeEva)
+    </h2>
+    <p class="text-gray-400 font-medium">
+      Real-time collaborative coding platform enabling multiple
+      developers to write, compile, and debug code together with live
+      synchronization
+    </p>
+
+    <div>
+      <li class="text-gray-400">Real-time code synchronization</li>
+      <li class="text-gray-400">Multiple language support</li>
+      <li class="text-gray-400">Live cursor tracking</li>
+      <li class="text-gray-400">Video/voice chat integration (soon)</li>
+      <li class="text-gray-400">
+        Code execution in sandboxed environment
+      </li>
+    </div>
+    <div class="flex flex-wrap gap-5">
+      <span
+        class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+        >React</span
+      >
+      <span
+        class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+        >Socket.io</span
+      >
+      <span
+        class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+        >Node.js</span
+      >
+      <span
+        class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+        >Monaco Editor</span
+      >
+      <span
+        class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+        >JWT Auth</span
+      >
+      <span
+        class="text-violet-500 py-1 px-3 flex bg-gray-500/10 items-center text-sm border border-violet-700 rounded-md"
+        >WebRTC</span
+      >
+    </div>
+  </div>
+</div>
+
+      </div>
+    </section>
+
+<!-- Contact -->
+    <section id="contact" class="">
+         <h2 class="text-5xl font-bold w-full text-center">
+        Let's
+        <span
+          class="bg-gradient-to-r from-purple-400 via-blue-400 to-blue-400 bg-clip-text text-transparent"
+          >Connect</span
+        >
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2  px-4 space-y-4 md-space-x-5 my-10 max-w-6xl mx-auto">
+        <div class=" space-y-10">
+            <h4 class="text-2xl font-semibold">Get In Touch</h4>
+            <p class="text-gray-400 ">Hi, I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Feel free to reach out!</p>
+
+            <div>
+                <span>Email</span>
+                <p class="font-bold">danyalarmanxy@gmail.com</p>
+            </div>
+            <div>
+            <span>Phone</span>
+            <p class="font-bold">+91 7044XXXXXX</p>
+            </div>
+        <div>
+           <span>Location</span>
+           <p class="font-bold">Available Worldwide</p>
+        </div>
+
+        </div>
+
+        <div class="w-full  bg-gray-600/20 rounded-md p-8 ">
+            <form class="space-y-5" action="">
+                <div class="flex flex-col gap-2">
+                    <label class="font-bold" for="Name ">Name</label>
+                    <input class="bg-gray-950 rounded-md p-2 border-2 border-gray-500" placeholder="Your Name" type="text">
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label class="font-bold" for="Email ">Email</label>
+                    <input class="bg-gray-950 rounded-md p-2 border-2 border-gray-500" placeholder="your@email.com" type="text">
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label for="Message">Message</label>
+                    <textarea class="bg-gray-950 rounded-md p-2 border-2 border-gray-500 w-full" placeholder="Your Message..." name="" id=""></textarea>
+                </div>
+                  
+                <button class="w-full bg-violet-700 text-black p-2 my-5 rounded-xl font-semibold">Send Message</button>
+            </form>
+
+        </div>
+
+      </div>
+
+    </section>
+    <footer class="py-5 border-t border-gray-800 ">
+        <div class="flex justify-center mx-5">
+            <p class="">&copy; 2025 Danyal Arman. All rigths reserverd.</p>
+            <!-- <p>Built with that</p> -->
+        </div>
+    </footer>
+
+    <script src="skills.js"></script>
+  </body>
+</html>
