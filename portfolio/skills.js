@@ -31,9 +31,7 @@ const categories = [
 
 const container = document.getElementById("skills-container");
 
-// Generate skill sections dynamically
 categories.forEach(category => {
-  // Create category section
   const section = document.createElement("div");
   section.classList.add("flex", "flex-col", "bg-gray-500/10", "p-6" , "pb-12", "rounded-md", "hover:border", "hover:border-violet-800", "transition-all" , "duration-1000")
   section.innerHTML = `
